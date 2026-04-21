@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Parent Component">
+        <div>
+            <p>Parent Component</p>
+            <lightning-button label="Show/Hide" variant="brand" onclick={showHideAction}></lightning-button>
+        </div>
+    </lightning-card>
+
+    <template if:true={flag}>
+        <c-riya-lwc8></c-riya-lwc8>
+    </template>
+    
+    
+</template>

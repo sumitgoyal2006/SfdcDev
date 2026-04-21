@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningMessageChannel>
+    <masterLabel>Sales Channel</masterLabel>
+    <isExposed>true</isExposed>
+    <description>Sales Message Channel for Sales Team</description>
+
+    <lightningMessageFields>
+        <fieldName>messageText</fieldName>
+        <description>Message Text field to Exchange Information Between Components</description>
+
+    </lightningMessageFields>
+
+</LightningMessageChannel>

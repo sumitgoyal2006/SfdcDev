@@ -1,0 +1,25 @@
+<template>
+    <lightning-card title="Create Account using UiRecordAPI" icon-name="standard:account">
+
+      <div class="slds-m-around_medium">
+        <lightning-input label="Enter Account Name" 
+                        placeholder="Type Account Name Here..."
+                        onchange={nameChangeHandler}
+                        value={name}>
+        </lightning-input>
+         <lightning-input label="Enter Phone Number" 
+                        placeholder="Type PHone Number Here..."
+                        onchange={phoneChangeHandler}
+                        value={phone}>
+        </lightning-input>
+
+        <lightning-button label="Save" variant="brand" onclick={handleClick}></lightning-button>
+    </div>
+    <div>
+        Hello: {name}
+       
+    </div>
+
+    </lightning-card>
+    
+</template>

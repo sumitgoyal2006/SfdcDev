@@ -1,0 +1,30 @@
+<template>
+    <lightning-card title="LDS Record View Form Example">
+        <div class="slds-m-around_medium">
+
+            <!--
+            <lightning-record-view-form record-id={recordId}
+                           object-api-name={objectApiName}>
+
+            <lightning-output-field field-name={name}></lightning-output-field>
+             <lightning-output-field field-name={phone}></lightning-output-field>
+              <lightning-output-field field-name={annualRevenue}></lightning-output-field>
+               <lightning-output-field field-name={industry}></lightning-output-field>
+
+            </lightning-record-view-form>  -->
+
+          <lightning-record-edit-form record-id={recordId}
+                           object-api-name="Account" onsuccess={handleSuccess} 
+                          density="comfy"  >
+
+                           <lightning-input-field field-name={name}></lightning-input-field>
+                            <lightning-input-field field-name={phone}></lightning-input-field>
+                             <lightning-input-field field-name={annualRevenue}></lightning-input-field>
+                              <lightning-input-field field-name={industry}></lightning-input-field>
+                    <lightning-button variant="brand" type="submit" label="Save" onclick={submitHandler}></lightning-button>
+            </lightning-record-edit-form>
+            
+        </div>
+
+    </lightning-card>
+</template>

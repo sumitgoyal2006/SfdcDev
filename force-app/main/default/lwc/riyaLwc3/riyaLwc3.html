@@ -1,0 +1,21 @@
+<template>
+    <lightning-card title="Search Details" icon-name="standard:account">
+        <div class="slds-m-around_medium">
+           <lightning-input label="Enter Account Id" 
+                           value={accountId}
+                            onchange={idChangeHandler}>
+           </lightning-input>
+        </div>
+
+
+        <div>
+
+            <lightning-datatable  key-field="id" 
+                                data={contactRecords} 
+                                columns={contactColumns}>
+             </lightning-datatable>
+
+        </div>
+    </lightning-card>
+    
+</template>

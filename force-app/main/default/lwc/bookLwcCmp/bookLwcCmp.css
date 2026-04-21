@@ -1,0 +1,60 @@
+.book-title
+{
+    font-size:20px;
+    font-weight:bold;
+}
+
+.book_author
+{
+    font-style: italic;
+    color: #555;
+}
+
+
+.book-container
+{
+    padding:1rem;
+}
+
+.book-card
+{
+    border-radius: 0.75rem;
+    background: white;
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.15);
+    transition: transform 0.2s ease,box-shadow 0.2s ease;
+}
+
+.book-year
+{
+    font-size: 0.9rem;
+    color:  #888;
+}
+
+.star-icon
+{
+    color:yellow;
+}
+
+.book-meta
+{
+    display:flex;
+    gap:0.5rem;
+    color:#555;
+    font-size:0.9rem;
+}
+
+.bestSeller-badge
+{
+    background-color: rgb(207, 144, 238);
+    color:white;
+    padding:0.2rem 0.5rem;
+    border-radius: 1rem;
+    font-size:0.75rem;
+    font-weight: bold;
+}
+
+.buynowbutton
+{
+    width:100%;
+    margin-top: 1rem;
+}

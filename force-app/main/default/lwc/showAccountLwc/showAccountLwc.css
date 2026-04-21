@@ -1,0 +1,28 @@
+.account-container {
+    border: 1px solid #d8dde6;
+    padding: 16px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.account-heading {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.rating-hot {
+    color: red;
+    font-weight: bold;
+}
+
+.rating-warm {
+    color: orange;
+    font-weight: bold;
+}
+
+.rating-cold {
+    color: blue;
+    font-weight: bold;
+}

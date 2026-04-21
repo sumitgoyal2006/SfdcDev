@@ -1,0 +1,5 @@
+{
+  "title" : "Available Accounts",
+  "description" : "Accounts Available within Organization",
+  "lightning:type" : "@apexClassType/c__AccountRetrievalController$AvailableAccounts"
+}

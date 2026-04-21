@@ -1,0 +1,18 @@
+<template>
+    <lightning-card title="Infinite Scroller Example">
+        <div class="slds-p-around_medium">
+
+            <template if:true={isLoading}>
+                <lightning-spinner alternative-text="Loading" size="medium">                    
+                </lightning-spinner>
+            </template>
+            <lightning-datatable data={accountList} 
+                columns={accountColums} 
+                key-field="id" 
+                onloadmore={handleLoadMore} 
+                enable-infinite-loading
+                load-more-offset="5">
+            </lightning-datatable>
+        </div>
+    </lightning-card>
+</template>

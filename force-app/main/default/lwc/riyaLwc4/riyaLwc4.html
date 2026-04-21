@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Publisher Component">
+        <div class="slds-m-around_medium">
+            <lightning-input label="Send a Message" 
+                            placeholder="Type Your Message Here"
+                            value={msgtosend}
+                            onchange={msgChangeHandler}></lightning-input>
+        
+             <lightning-button label="Send Message" variant="brand" onclick={sendHandler}></lightning-button>
+        </div>
+       
+    </lightning-card>
+    
+</template>

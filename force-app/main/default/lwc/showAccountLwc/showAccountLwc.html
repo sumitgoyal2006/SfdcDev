@@ -1,0 +1,39 @@
+<template>
+    <lightning-card title="Account Records" icon-name="standard:account">
+       
+         <template if:true={accounts}>
+             <template for:each={accounts} for:item="acc">
+            <div key={acc.name} class="account-container">
+
+                <!-- Bold Heading -->
+                <h2 class="account-heading">
+                    {acc.name}
+                </h2>
+                
+                <p><strong>Type:</strong> {acc.type}</p>
+                <p><strong>Industry:</strong> {acc.industry}</p>
+                <p><strong>Phone:</strong> {acc.phone}</p>
+                <!-- Website Clickable -->
+                <p>
+                    <strong>Website:</strong>
+                    <a href={acc.websiteUrl} target="_blank">
+                        {acc.website}
+                    </a>
+                </p>
+
+                <!-- Rating Colored -->
+                <p>
+                    <strong>Rating:</strong>
+                    <span class={acc.ratingClass}>
+                        {acc.rating}
+                    </span>
+                </p>
+
+            </div>
+            </template>
+        </template>
+        <template if:false={accounts}>
+            <p>No accounts available.</p>
+        </template>
+    </lightning-card>
+</template>

@@ -1,0 +1,5 @@
+{
+  "title" : "Available Books",
+  "description" : "Books Available within Organization",
+  "lightning:type" : "@apexClassType/c__BookRetrivelController$BookFilter"
+}
